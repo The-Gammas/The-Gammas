@@ -4,7 +4,7 @@ Covers only the logic a silent bug would make invisible in the benchmark: the tr
 tangent reference (leakage), the paired reconfiguration, chunked log extraction, the
 fingerprint layout and the delayed EV conversion. No project data required.
 
-Run: ``pixi run python -m unittest discover -s <this directory>``
+Run from the repo root: ``make test`` (or ``python -m unittest discover -s tests``).
 """
 
 from __future__ import annotations

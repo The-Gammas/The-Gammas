@@ -10,6 +10,7 @@ Where files go, what deserves a test, notebook conventions and the Git flow are 
 - **Never edit another person's `sandbox/<name>/`.** Shared areas (`gammas/`, `tests/`, `pipeline/`,
   `docs/`, `README.md`) change through a branch + PR, never a direct commit to `main`.
 - **Never commit data, subject-level files, real subject IDs, or notebook outputs containing them.**
+  `make test` checks the saved outputs in `pipeline/`; it does not check `sandbox/`.
 - **Never `git push --force` or rewrite `main` history** without the repo owner's explicit go-ahead.
 - **Cite the source of any claim** (a meeting minute, a notebook cell, a paper in
   [`manuscript/references.md`](manuscript/references.md)) — do not assert a number from memory.

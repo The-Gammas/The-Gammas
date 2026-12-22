@@ -10,7 +10,7 @@ interface; command-line Git is equally welcome.
 | `sandbox/<your-name>/` | Draft notebooks, scripts and notes | Edit only your own folder |
 | `pipeline/` | Group-reviewed explanatory notebooks | Coordinate with the notebook owner or use a pull request |
 | `gammas/` | The shared A/B data layer, imported by every notebook | Pull request, and `python -m unittest discover -s tests` must pass |
-| `tests/` | Unit tests for `gammas/`, no data required | Pull request; add a test with the behaviour it protects |
+| `tests/` | Tests for `gammas/` and for the repo itself, no data required | Pull request; add a test with the behaviour it protects |
 | `data/` | Local HCP downloads | Never commit its contents |
 
 `gammas/` sits at the repo root rather than in `src/` because we never install this repo: notebooks add
@@ -42,6 +42,10 @@ tangent reference and the subject-level split with its CV folds (a leak would ra
 rest on. **Don't** write one for anything needing the 9 GB of HCP data — that is what the reproduction
 gate in `pipeline/02` cell 10 is for — nor for plotting, thin wrappers over NumPy or scikit-learn, or a
 function whose failure mode is an obvious exception.
+
+`tests/test_repo.py` checks the repository rather than the code: relative links in the maintained docs,
+and `pipeline/` notebooks without stored errors, personal paths or subject identifiers. If it fails after
+you re-run a notebook, clear or fix the output it names.
 
 **Prefer a predictable outcome over a recorded one:** a value you can derive by hand
 (`(0.8 − 0.2) / 0.8`), a mathematical property (held-out rows must not move a fitted reference), or a
