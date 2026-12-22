@@ -9,19 +9,38 @@ HCP N-back · Neuromatch Academy CompNeuro 2026 · Pod Ifrit Ras el Hanout · Gr
 [![Project closed 24 Jul 2026](https://img.shields.io/badge/project-closed_24_Jul_2026-455a64)](docs/final-report.md)
 [![Dataset HCP N-back](https://img.shields.io/badge/dataset-HCP_N--back_(A%2FB)-c62828)](data/README.md)
 [![Atlas Glasser 360](https://img.shields.io/badge/atlas-Glasser_360_·_Cole--Anticevic-00897b)](docs/data-dictionary.md)
-[![Tests](https://img.shields.io/badge/tests_·_no_data_needed-43a047)](tests/)
+[![CI](https://github.com/The-Gammas/The-Gammas/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/The-Gammas/The-Gammas/actions/workflows/ci.yml)
 [![License MIT + CC BY 4.0](https://img.shields.io/badge/license-MIT_·_CC--BY--4.0-1e88e5)](LICENSE)
 
 </div>
 
 ## What we found
 
-The 78-feature reconfiguration fingerprint (2-back − 0-back FC, 12 Cole-Anticevic networks) **predicts
-2-back accuracy in held-out participants**: repeated-CV **r = +0.366 ± 0.024** (n = 336, permutation
-p < 0.001), transferring to the identity-disjoint cohort A at **r = +0.398**. The directional prediction
-was **refined rather than confirmed**: segregation drops under load (Δ = −0.0236, p = 3.45e-05) but a
-larger drop does not predict better performance, and a regional activation contrast predicts more
-strongly (r = 0.600) — so whether the signal is *specific to connectivity* stays open.
+We compared each person's brain connectivity during an easy memory task (0-back) and a harder one
+(2-back), and asked whether that change predicts how well *other, unseen* people perform.
+
+- **The pattern predicts.** The 78-feature reconfiguration fingerprint (2-back − 0-back FC, 12
+  Cole-Anticevic networks) predicts 2-back accuracy in held-out participants: repeated-CV
+  **r = +0.366 ± 0.024** (n = 336).
+- **It transfers.** Trained on 301 participants and tested on 100 others from the same HCP study, it
+  reaches **r = +0.398** (bootstrap 95% CI [+0.25, +0.53]).
+- **The direction was refined, not confirmed.** Network segregation drops under load as a group effect
+  (Δ = −0.0236, p = 3.45e-05), but a larger drop does not predict better performance (r = −0.105,
+  p = 0.054).
+- **A simpler signal predicts more strongly.** Regional activation reaches r = 0.600, and 0-back
+  activation alone 0.571. Whether the signal is *specific to connectivity* stays open.
+
+![Cross-validated correlation with 2-back accuracy for six feature sets: 0-back FC 0.27, FC reconfiguration 0.37, both combined 0.33, activation contrast 0.60, 0-back activation 0.57 and 2-back activation 0.57.](docs/figures/results-summary.png)
+
+*Blue, functional connectivity; orange, regional activation. The comparison is post hoc and not matched
+for number of features. Drawn from the stored output of `pipeline/02` by
+[`make_results_summary.py`](docs/figures/make_results_summary.py).*
+
+**Read these numbers with four limits in mind.** Both cohorts come from the same HCP study, so the
+transfer is not an external validation. HCP includes siblings and family structure is not modelled. The
+correlation nearly halves once 0-back accuracy is controlled (0.405 to 0.219 in the same partition), so
+part of it is general ability. Vascular reactivity is uncontrolled in the activation comparison. Details:
+[final report §7](docs/final-report.md).
 
 > **📕 [`docs/final-report.md`](docs/final-report.md) is the source of truth.** Any number quoted
 > elsewhere without a protocol, an `n` and a source cell is superseded by it; everything dated before
@@ -37,7 +56,7 @@ Then, depending on why you came:
 
 | I want to… | Go to |
 |---|---|
-| **Re-run the analysis** | [`data/README.md`](data/README.md) for the data, then `make reproduce` (~8 min) |
+| **Re-run the analysis** | [`data/README.md`](data/README.md) for the data (~9 GB), then `make reproduce` (~8 min) |
 | **Reuse the code** | [`gammas/`](gammas/) and [`tests/`](tests/) · `make test` runs in under a second |
 | **Read the submitted abstract** | [`manuscript/abstract.md`](manuscript/abstract.md) |
 | **Contribute** | [CONTRIBUTING.md](CONTRIBUTING.md) (where things go, branches, tests) · [AGENTS.md](AGENTS.md) (agent contract) |
@@ -51,7 +70,7 @@ sandbox notebooks below stay as the dated source record, so the chronology remai
 
 | Result | Number | Where |
 |---|---|---|
-| Reconfiguration predicts WM | r ≈ 0.366, perm p < 0.001 | source [`sandbox/jaime/04`](sandbox/jaime/04_goutham_pipeline_on_B.ipynb) |
+| Reconfiguration predicts WM | r ≈ 0.366 repeated CV; permutation p < 0.001 for the seed-42 partition (r = 0.405) | source [`sandbox/jaime/04`](sandbox/jaime/04_goutham_pipeline_on_B.ipynb) |
 | Identity-disjoint B→A transfer *(same HCP study, not an external cohort)* | r ≈ 0.398 | source [`sandbox/jaime/05`](sandbox/jaime/05_dataset_A_external_validation.ipynb) |
 | **The result that changed the conclusion:** activation predicts more strongly; reconfiguration adds nothing clear over 0-back FC | 0.600 vs 0.366 | source [`sandbox/jaime/08`](sandbox/jaime/08_activation_vs_reconfiguration.ipynb) |
 | Tangent-space representation evaluated | **POSTPONE ADOPTION** | [`pipeline/03`](pipeline/03_method_benchmark_tangent_fc.ipynb) |
@@ -61,9 +80,9 @@ sandbox notebooks below stay as the dated source record, so the chronology remai
 
 ```text
 gammas/        shared A/B data layer: datasets → preprocessing → connectivity → evaluation
-tests/         unit tests for the layer, no data required
+tests/         tests for the layer and for the repo itself (links, notebook outputs), no data required
 pipeline/      group-reviewed notebooks: EDA, canonical evidence, two benchmarks
-docs/          final report, data dictionary, meeting minutes, frozen archive/
+docs/          final report, data dictionary, README figure, meeting minutes, frozen archive/
 manuscript/    abstract, references, proposal, literature review, writing guide, the presented deck
 sandbox/       per-person exploration, one folder per member — the audit trail
 data/          local HCP data — gitignored except its README, never committed
@@ -92,7 +111,7 @@ slides and meetings. Methods contributed by a teammate stay under their name in
 **Google Colab.** A notebook's setup cell clones the repo and installs requirements — that brings the
 *code*, not the HCP data (~1 GB for A, ~8 GB for B): fetch that per [`data/README.md`](data/README.md).
 
-**Local** (`requirements.txt` is known-good on Python 3.12):
+**Local** (Python 3.12; CI tests the newest library versions and the oldest ones `requirements.txt` allows):
 
 ```bash
 git clone https://github.com/The-Gammas/The-Gammas.git
@@ -120,6 +139,7 @@ The NMA subset derives from the **Human Connectome Project**; every user must fo
 Raw data and subject-level derived files are **not** versioned here — see
 [`data/README.md`](data/README.md) to obtain and place them.
 
-Code under the **MIT License**, text and figures under **CC BY 4.0** ([LICENSE](LICENSE)). If you reuse
+Code under the **MIT License** ([LICENSE](LICENSE)), text and figures under **CC BY 4.0**
+([LICENSE-DOCS.md](LICENSE-DOCS.md)). If you reuse
 this work, cite it with [CITATION.cff](CITATION.cff) and credit the authors in [AUTHORS.md](AUTHORS.md).
 Conduct: we keep the [NMA Code of Conduct](https://docs.neuromatch.io/p/vIfHFwWpiwsIOa/Code-of-Conduct).

@@ -133,6 +133,11 @@ the `gammas` package on the recorded environment (Python 3.12), in **23 s**, no 
 artifact: 0.3664 ± 0.0237, seed-42 0.4052, and the six-row representation panel (0.2745 · 0.3664 ·
 0.3329 · 0.6000 · 0.5713 · 0.5688) all reproduced to four decimals.
 
+**Second re-run, 22 Dec 2026, other platform and newer libraries.** Every row of the table above was
+recomputed from `data/` on Linux (Python 3.12.16, NumPy 2.5.5, SciPy 1.18.1, scikit-learn 1.10.0,
+pandas 3.1.2) and matches at the precision printed here. The cells of `pipeline/02` were executed as
+committed, except that the two permutation loops ran in four processes over the same permutations.
+
 ---
 
 ## 6 · What held, what was refined, what stayed unresolved
@@ -186,7 +191,8 @@ Carried from the same evidence base:
 
 ## 8 · Reproduce it
 
-1. **Environment.** Python 3.12; `pip install -r requirements.txt` from the repo root. The frozen run
+1. **Environment.** Python 3.12; `pip install -r requirements.txt` from the repo root (SciPy 1.15 is the
+   real minimum: `gammas.evaluation` uses its `rng=` argument). The frozen run
    used NumPy 2.5.1, SciPy 1.18.0, scikit-learn 1.9.0, pandas 3.0.3, matplotlib 3.11.0 (`pipeline/02`
    cell 32). Sanity check without any data: `python -m unittest discover -s tests` (seconds, no data).
 2. **Data.** Not in Git. Accept the HCP Data Use Terms, run the two official NMA loader notebooks and
@@ -225,9 +231,9 @@ The directory tree lives in the [root README](../README.md) and the rules for ad
 | [`pipeline/04`](../pipeline/04_goutham_pipeline_reconciliation.ipynb) | why the submitted numbers differ from the canonical ones |
 | [`manuscript/abstract.md`](../manuscript/abstract.md) | what was submitted, exactly as sent |
 
-**Why [`docs/archive/`](archive/) is kept.** Its three files are the decision trail, so they are moved,
-dated and banner-marked, never condensed or rewritten; their internal links point at pre-archive paths
-and are not maintained. `2026-07-22_project-plan.md` is the plan that ran the project until the W3D5
+**Why [`docs/archive/`](archive/README.md) is kept.** Its three files are the decision trail, so they are
+moved, dated and banner-marked, never condensed or rewritten; their internal links point at pre-archive
+paths, which the [archive index](archive/README.md) maps to the current ones. `2026-07-22_project-plan.md` is the plan that ran the project until the W3D5
 scope freeze (cohort choice, cohort-A pilot, open items as they stood), `2026-07-10_goutham-poc.md` is
 Goutham Arcod's Triple-Network proof-of-concept — the origin of the method the project ended up
 testing, kept unaltered including its attribution — and `2026-07-17_abstract-merge-rationale.md`
