@@ -13,8 +13,20 @@ authors:
     family-names: Arcod
   - given-names: Jaime Alonso
     family-names: Pineda Moreno
+    orcid: 'https://orcid.org/0009-0007-4188-8834'
   - given-names: Arefeh
     family-names: Lali Dehaghi
+abstract: >-
+  Tests whether the change in functional connectivity between 0-back and 2-back predicts 2-back
+  accuracy in held-out participants, using two NMA-curated Human Connectome Project cohorts. Contains
+  the shared data layer, the executed canonical notebook and the final report. No data is included.
+keywords:
+  - fMRI
+  - functional connectivity
+  - working memory
+  - n-back
+  - Human Connectome Project
+  - brain-behaviour prediction
 repository-code: 'https://github.com/The-Gammas/The-Gammas'
 license:
   - MIT

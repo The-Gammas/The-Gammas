@@ -19,29 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-DOCUMENTATION, TEXT AND FIGURES — CC BY 4.0
-
-The MIT terms above cover the code: the `gammas/` package, `tests/`, the code
-cells of the notebooks in `pipeline/` and `sandbox/`, and any script in this
-repository.
-
-Everything else authored by the team is licensed under the Creative Commons
-Attribution 4.0 International License (CC BY 4.0):
-Markdown documentation, meeting minutes, the manuscript text, the presenter
-guide, the slide deck and the figures — including figure output embedded in
-notebooks.
-
-  https://creativecommons.org/licenses/by/4.0/
-
-Attribution under either license: "The Gammas — Neuromatch Academy CompNeuro
-2026", author list in AUTHORS.md, source https://github.com/The-Gammas/The-Gammas.
-
-Not covered by either license:
-
-- HCP data. No data is stored in this repository. The Human Connectome Project
-  N-back data remain under their own Data Use Terms; see data/README.md.
-- Third-party material referenced or cited (publications, external figures)
-  remains under its own terms.

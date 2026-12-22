@@ -49,4 +49,4 @@ files — in [`docs/final-report.md`](docs/final-report.md) and
 ## Citing this work
 
 Machine-readable metadata: [`CITATION.cff`](CITATION.cff). Licensing: MIT for code, CC BY 4.0 for
-documentation, text and figures — see [`LICENSE`](LICENSE).
+documentation, text and figures — see [`LICENSE`](LICENSE) and [`LICENSE-DOCS.md`](LICENSE-DOCS.md).

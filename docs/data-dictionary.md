@@ -214,8 +214,8 @@ overlap (§7). Real IDs are subject-level — keep them out of committed outputs
 
 #### `hcp_atlas_339.npz` — atlas geometry (B only)
 
-A zip of 3 named arrays; the *spatial* description the rest of the data lacks. **Not yet used** by any
-loader.
+A zip of 3 named arrays; the *spatial* description the rest of the data lacks. Not read by the
+`gammas` loaders; `pipeline/02` and `pipeline/04` use `coords` for the brain maps.
 
 | Array | Shape | Type | Meaning |
 |---|---|---|---|
