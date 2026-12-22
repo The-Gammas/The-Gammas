@@ -15,7 +15,8 @@ reproduces.
 > **Title:** *Adaptive Functional Network Reconfiguration for Predicting Individual Working-Memory
 > Performance* (Valeria softened "Predicts" → "for Predicting" to avoid a direct affirmation).
 > **Authors (5):** Valeria Moraga · Kerem Akyurt · Goutham Arcod · Jaime Alonso Pineda Moreno · Arefeh
-> Lali Dehaghi. *(Pratik is not on the author list.)*
+> Lali Dehaghi. *(Pratik is not on the author list.)* This is the order in the minutes; the PDF itself
+> lists them differently, see [`AUTHORS.md`](../AUTHORS.md).
 
 **Submitted text (Valeria, 21:17 — about 308 words, over the team's 250 guide but NMA sets no limit)**
 
