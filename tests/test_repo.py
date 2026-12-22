@@ -17,6 +17,7 @@ FROZEN = ("docs/archive/2026-", "docs/meetings/")
 SKIPPED_DIRS = {".git", ".venv", "venv", "env", "tmp", "node_modules", ".ipynb_checkpoints"}
 
 LINK = re.compile(r"\]\(<?([^)>\s]+)>?(?:\s+\"[^\"]*\")?\)")
+HTML_LINK = re.compile(r'(?:href|src|srcset)="([^"]+)"')
 HOME_PATH = re.compile(r"/Users/[\w.-]+|/home/[\w.-]+|[A-Z]:\\Users\\[\w.-]+")
 #: Six-digit tokens standing alone in a table cell or column, the form of a real HCP subject ID.
 SUBJECT_ID = re.compile(r"(?:<td>|<th>|^|\s{2,}|')([1-9]\d{5})(?=</t[dh]>|\s|'|$)", re.MULTILINE)
@@ -54,7 +55,8 @@ class LinkTests(unittest.TestCase):
             name = document.relative_to(ROOT).as_posix()
             if name.startswith(FROZEN):
                 continue
-            for target in LINK.findall(document.read_text(encoding="utf-8")):
+            content = document.read_text(encoding="utf-8")
+            for target in LINK.findall(content) + HTML_LINK.findall(content):
                 if re.match(r"[a-z]+:", target) or target.startswith("#"):
                     continue
                 if not (document.parent / unquote(target.split("#")[0])).exists():

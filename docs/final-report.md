@@ -220,7 +220,7 @@ instead of retyping it. The submitted abstract stays exactly as sent; the correc
 
 ## 9 · Where each fact is authoritative
 
-The directory tree lives in the [root README](../README.md) and the rules for adding to it in
+The folder map lives in the [root README](../README.md) and the rules for adding to it in
 [`CONTRIBUTING.md`](../CONTRIBUTING.md). Listed here: only the ownerships a path name does not reveal.
 
 | Path | Source of truth for |

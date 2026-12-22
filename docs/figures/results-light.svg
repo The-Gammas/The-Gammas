@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 500" width="1280" height="500" role="img" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"><title>Cross-validated correlation with 2-back accuracy for six feature sets</title>
+<rect width="1280" height="500" rx="20" fill="#F6F7F9"/>
+<text x="48.0" y="54.0" font-size="25" font-weight="600" fill="#16202E" text-anchor="start">Connectivity change predicts performance in unseen people; activation predicts it better.</text>
+<line x1="470.0" x2="470.0" y1="84" y2="418" stroke="#D5DAE1" stroke-width="1.5"/>
+<text x="470.0" y="444.0" font-size="18" font-weight="400" fill="#526071" text-anchor="middle">0</text>
+<line x1="670.0" x2="670.0" y1="84" y2="418" stroke="#D5DAE1" stroke-width="1.5"/>
+<text x="670.0" y="444.0" font-size="18" font-weight="400" fill="#526071" text-anchor="middle">0.2</text>
+<line x1="870.0" x2="870.0" y1="84" y2="418" stroke="#D5DAE1" stroke-width="1.5"/>
+<text x="870.0" y="444.0" font-size="18" font-weight="400" fill="#526071" text-anchor="middle">0.4</text>
+<line x1="1070.0" x2="1070.0" y1="84" y2="418" stroke="#D5DAE1" stroke-width="1.5"/>
+<text x="1070.0" y="444.0" font-size="18" font-weight="400" fill="#526071" text-anchor="middle">0.6</text>
+<text x="48.0" y="112.0" font-size="18" font-weight="600" fill="#0072B2" text-anchor="start">Functional connectivity · 78 to 156 features</text>
+<text x="48.0" y="153.0" font-size="21" font-weight="400" fill="#16202E" text-anchor="start">0-back connectivity</text>
+<line x1="712.0" x2="776.0" y1="146" y2="146" stroke="#0072B2" stroke-width="4" stroke-linecap="round"/>
+<circle cx="744.0" cy="146" r="9" fill="#0072B2"/>
+<rect x="787.0" y="132" width="56" height="28" fill="#F6F7F9"/>
+<text x="792.0" y="153.0" font-size="21" font-weight="400" fill="#16202E" text-anchor="start">0.27</text>
+<text x="48.0" y="193.0" font-size="21" font-weight="700" fill="#16202E" text-anchor="start">Reconfiguration (2-back − 0-back)</text>
+<line x1="812.0" x2="860.0" y1="186" y2="186" stroke="#0072B2" stroke-width="4" stroke-linecap="round"/>
+<circle cx="836.0" cy="186" r="11" fill="#0072B2"/>
+<rect x="871.0" y="172" width="56" height="28" fill="#F6F7F9"/>
+<text x="876.0" y="193.0" font-size="21" font-weight="700" fill="#16202E" text-anchor="start">0.37</text>
+<text x="48.0" y="233.0" font-size="21" font-weight="400" fill="#16202E" text-anchor="start">0-back + reconfiguration</text>
+<line x1="777.0" x2="829.0" y1="226" y2="226" stroke="#0072B2" stroke-width="4" stroke-linecap="round"/>
+<circle cx="803.0" cy="226" r="9" fill="#0072B2"/>
+<rect x="840.0" y="212" width="56" height="28" fill="#F6F7F9"/>
+<text x="845.0" y="233.0" font-size="21" font-weight="400" fill="#16202E" text-anchor="start">0.33</text>
+<text x="48.0" y="276.0" font-size="18" font-weight="600" fill="#C24E00" text-anchor="start">Regional activation · 360 features</text>
+<text x="48.0" y="317.0" font-size="21" font-weight="400" fill="#16202E" text-anchor="start">Activation contrast (2-back − 0-back)</text>
+<line x1="1054.0" x2="1086.0" y1="310" y2="310" stroke="#C24E00" stroke-width="4" stroke-linecap="round"/>
+<rect x="1061.0" y="301" width="18" height="18" rx="2" fill="#C24E00"/>
+<rect x="1097.0" y="296" width="56" height="28" fill="#F6F7F9"/>
+<text x="1102.0" y="317.0" font-size="21" font-weight="400" fill="#16202E" text-anchor="start">0.60</text>
+<text x="48.0" y="357.0" font-size="21" font-weight="400" fill="#16202E" text-anchor="start">0-back activation alone</text>
+<line x1="1027.0" x2="1055.0" y1="350" y2="350" stroke="#C24E00" stroke-width="4" stroke-linecap="round"/>
+<rect x="1032.0" y="341" width="18" height="18" rx="2" fill="#C24E00"/>
+<rect x="1066.0" y="336" width="56" height="28" fill="#F6F7F9"/>
+<text x="1071.0" y="357.0" font-size="21" font-weight="400" fill="#16202E" text-anchor="start">0.57</text>
+<text x="48.0" y="397.0" font-size="21" font-weight="400" fill="#16202E" text-anchor="start">2-back activation alone</text>
+<line x1="1024.0" x2="1054.0" y1="390" y2="390" stroke="#C24E00" stroke-width="4" stroke-linecap="round"/>
+<rect x="1030.0" y="381" width="18" height="18" rx="2" fill="#C24E00"/>
+<rect x="1065.0" y="376" width="56" height="28" fill="#F6F7F9"/>
+<text x="1070.0" y="397.0" font-size="21" font-weight="400" fill="#16202E" text-anchor="start">0.57</text>
+<text x="470.0" y="476.0" font-size="18" font-weight="400" fill="#526071" text-anchor="start">Cross-validated correlation with 2-back accuracy (r) · bars: ± SD across 20 partitions</text>
+</svg>

@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 460" width="1280" height="460" role="img" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"><title>The Gammas. Does the change in brain connectivity under memory load predict how well a person will perform? Triangle of 78 network connectivity changes.</title>
+<rect width="1280" height="460" rx="20" fill="#151B23"/>
+<text x="56.0" y="118.0" font-size="68" font-weight="700" fill="#F0F4F9" text-anchor="start">The Gammas</text>
+<text x="56.0" y="186.0" font-size="31" font-weight="400" fill="#F0F4F9" text-anchor="start">Does the change in brain connectivity</text>
+<text x="56.0" y="228.0" font-size="31" font-weight="400" fill="#F0F4F9" text-anchor="start">under memory load predict how well</text>
+<text x="56.0" y="270.0" font-size="31" font-weight="400" fill="#F0F4F9" text-anchor="start">a person will perform?</text>
+<text x="56.0" y="340.0" font-size="21" font-weight="400" fill="#A3AFBE" text-anchor="start">HCP N-back fMRI · 401 people in two cohorts</text>
+<text x="56.0" y="370.0" font-size="21" font-weight="400" fill="#A3AFBE" text-anchor="start">Neuromatch Academy, Computational Neuroscience 2026</text>
+<rect x="720" y="42" width="27" height="27" rx="5" fill="#704B4D"/>
+<rect x="720" y="72" width="27" height="27" rx="5" fill="#3D3841"/>
+<rect x="720" y="102" width="27" height="27" rx="5" fill="#5E4448"/>
+<rect x="720" y="132" width="27" height="27" rx="5" fill="#35353F"/>
+<rect x="720" y="162" width="27" height="27" rx="5" fill="#3C3841"/>
+<rect x="720" y="192" width="27" height="27" rx="5" fill="#5A4348"/>
+<rect x="720" y="222" width="27" height="27" rx="5" fill="#453B43"/>
+<rect x="720" y="252" width="27" height="27" rx="5" fill="#5C4448"/>
+<rect x="720" y="282" width="27" height="27" rx="5" fill="#614649"/>
+<rect x="720" y="312" width="27" height="27" rx="5" fill="#37363F"/>
+<rect x="720" y="342" width="27" height="27" rx="5" fill="#C86C62"/>
+<rect x="720" y="372" width="27" height="27" rx="5" fill="#794E4F"/>
+<rect x="750" y="72" width="27" height="27" rx="5" fill="#314559"/>
+<rect x="750" y="102" width="27" height="27" rx="5" fill="#2F3F50"/>
+<rect x="750" y="132" width="27" height="27" rx="5" fill="#416B8E"/>
+<rect x="750" y="162" width="27" height="27" rx="5" fill="#2E3D4C"/>
+<rect x="750" y="192" width="27" height="27" rx="5" fill="#33485D"/>
+<rect x="750" y="222" width="27" height="27" rx="5" fill="#453B43"/>
+<rect x="750" y="252" width="27" height="27" rx="5" fill="#614649"/>
+<rect x="750" y="282" width="27" height="27" rx="5" fill="#493D43"/>
+<rect x="750" y="312" width="27" height="27" rx="5" fill="#3B3840"/>
+<rect x="750" y="342" width="27" height="27" rx="5" fill="#2D323D"/>
+<rect x="750" y="372" width="27" height="27" rx="5" fill="#4B3E44"/>
+<rect x="780" y="102" width="27" height="27" rx="5" fill="#344C62"/>
+<rect x="780" y="132" width="27" height="27" rx="5" fill="#437096"/>
+<rect x="780" y="162" width="27" height="27" rx="5" fill="#3C607E"/>
+<rect x="780" y="192" width="27" height="27" rx="5" fill="#426D92"/>
+<rect x="780" y="222" width="27" height="27" rx="5" fill="#514046"/>
+<rect x="780" y="252" width="27" height="27" rx="5" fill="#4E3E45"/>
+<rect x="780" y="282" width="27" height="27" rx="5" fill="#6A494B"/>
+<rect x="780" y="312" width="27" height="27" rx="5" fill="#304253"/>
+<rect x="780" y="342" width="27" height="27" rx="5" fill="#38556F"/>
+<rect x="780" y="372" width="27" height="27" rx="5" fill="#395873"/>
+<rect x="810" y="132" width="27" height="27" rx="5" fill="#5398CE"/>
+<rect x="810" y="162" width="27" height="27" rx="5" fill="#3C5F7D"/>
+<rect x="810" y="192" width="27" height="27" rx="5" fill="#4C88B7"/>
+<rect x="810" y="222" width="27" height="27" rx="5" fill="#2B323C"/>
+<rect x="810" y="252" width="27" height="27" rx="5" fill="#2E333D"/>
+<rect x="810" y="282" width="27" height="27" rx="5" fill="#2A313C"/>
+<rect x="810" y="312" width="27" height="27" rx="5" fill="#3D6282"/>
+<rect x="810" y="342" width="27" height="27" rx="5" fill="#497FAB"/>
+<rect x="810" y="372" width="27" height="27" rx="5" fill="#44739A"/>
+<rect x="840" y="162" width="27" height="27" rx="5" fill="#3E6586"/>
+<rect x="840" y="192" width="27" height="27" rx="5" fill="#395873"/>
+<rect x="840" y="222" width="27" height="27" rx="5" fill="#483C43"/>
+<rect x="840" y="252" width="27" height="27" rx="5" fill="#29323E"/>
+<rect x="840" y="282" width="27" height="27" rx="5" fill="#5F4549"/>
+<rect x="840" y="312" width="27" height="27" rx="5" fill="#2E3C4C"/>
+<rect x="840" y="342" width="27" height="27" rx="5" fill="#4679A2"/>
+<rect x="840" y="372" width="27" height="27" rx="5" fill="#3D6281"/>
+<rect x="870" y="192" width="27" height="27" rx="5" fill="#58A4DF"/>
+<rect x="870" y="222" width="27" height="27" rx="5" fill="#3D3841"/>
+<rect x="870" y="252" width="27" height="27" rx="5" fill="#544146"/>
+<rect x="870" y="282" width="27" height="27" rx="5" fill="#554146"/>
+<rect x="870" y="312" width="27" height="27" rx="5" fill="#3B5C79"/>
+<rect x="870" y="342" width="27" height="27" rx="5" fill="#559CD4"/>
+<rect x="870" y="372" width="27" height="27" rx="5" fill="#497FAA"/>
+<rect x="900" y="222" width="27" height="27" rx="5" fill="#6A494B"/>
+<rect x="900" y="252" width="27" height="27" rx="5" fill="#604549"/>
+<rect x="900" y="282" width="27" height="27" rx="5" fill="#4D3E45"/>
+<rect x="900" y="312" width="27" height="27" rx="5" fill="#4C3E44"/>
+<rect x="900" y="342" width="27" height="27" rx="5" fill="#4B3E44"/>
+<rect x="900" y="372" width="27" height="27" rx="5" fill="#3A3740"/>
+<rect x="930" y="252" width="27" height="27" rx="5" fill="#4C3E44"/>
+<rect x="930" y="282" width="27" height="27" rx="5" fill="#865452"/>
+<rect x="930" y="312" width="27" height="27" rx="5" fill="#393740"/>
+<rect x="930" y="342" width="27" height="27" rx="5" fill="#704B4D"/>
+<rect x="930" y="372" width="27" height="27" rx="5" fill="#403A41"/>
+<rect x="960" y="282" width="27" height="27" rx="5" fill="#534146"/>
+<rect x="960" y="312" width="27" height="27" rx="5" fill="#403941"/>
+<rect x="960" y="342" width="27" height="27" rx="5" fill="#CB6D62"/>
+<rect x="960" y="372" width="27" height="27" rx="5" fill="#764D4E"/>
+<rect x="990" y="312" width="27" height="27" rx="5" fill="#2E3E4E"/>
+<rect x="990" y="342" width="27" height="27" rx="5" fill="#2F4051"/>
+<rect x="990" y="372" width="27" height="27" rx="5" fill="#2C323D"/>
+<rect x="1020" y="342" width="27" height="27" rx="5" fill="#5091C3"/>
+<rect x="1020" y="372" width="27" height="27" rx="5" fill="#46779F"/>
+<rect x="1050" y="372" width="27" height="27" rx="5" fill="#395974"/>
+<text x="757.0" y="62.0" font-size="17" font-weight="400" fill="#A3AFBE" text-anchor="start">Auditory</text>
+<text x="787.0" y="92.0" font-size="17" font-weight="400" fill="#A3AFBE" text-anchor="start">Cingulo-opercular</text>
+<text x="817.0" y="122.0" font-size="17" font-weight="400" fill="#A3AFBE" text-anchor="start">Default</text>
+<text x="847.0" y="152.0" font-size="17" font-weight="400" fill="#A3AFBE" text-anchor="start">Dorsal attention</text>
+<text x="877.0" y="182.0" font-size="17" font-weight="400" fill="#A3AFBE" text-anchor="start">Frontoparietal</text>
+<text x="907.0" y="212.0" font-size="17" font-weight="400" fill="#A3AFBE" text-anchor="start">Language</text>
+<text x="937.0" y="242.0" font-size="17" font-weight="400" fill="#A3AFBE" text-anchor="start">Orbito-affective</text>
+<text x="967.0" y="272.0" font-size="17" font-weight="400" fill="#A3AFBE" text-anchor="start">Posterior multimodal</text>
+<text x="997.0" y="302.0" font-size="17" font-weight="400" fill="#A3AFBE" text-anchor="start">Somatomotor</text>
+<text x="1027.0" y="332.0" font-size="17" font-weight="400" fill="#A3AFBE" text-anchor="start">Ventral multimodal</text>
+<text x="1057.0" y="362.0" font-size="17" font-weight="400" fill="#A3AFBE" text-anchor="start">Visual 1</text>
+<text x="1087.0" y="392.0" font-size="17" font-weight="400" fill="#A3AFBE" text-anchor="start">Visual 2</text>
+<rect x="1080" y="54" width="17" height="12" fill="#5AA9E6"/>
+<rect x="1097" y="54" width="17" height="12" fill="#4E8BBC"/>
+<rect x="1114" y="54" width="17" height="12" fill="#426D91"/>
+<rect x="1131" y="54" width="17" height="12" fill="#354F66"/>
+<rect x="1148" y="54" width="17" height="12" fill="#29313C"/>
+<rect x="1165" y="54" width="17" height="12" fill="#5C4448"/>
+<rect x="1182" y="54" width="17" height="12" fill="#8E5654"/>
+<rect x="1199" y="54" width="17" height="12" fill="#C16960"/>
+<rect x="1216" y="54" width="17" height="12" fill="#F47C6C"/>
+<text x="1080.0" y="44.0" font-size="16" font-weight="400" fill="#A3AFBE" text-anchor="start">weaker</text>
+<text x="1233.0" y="44.0" font-size="16" font-weight="400" fill="#A3AFBE" text-anchor="end">stronger</text>
+<text x="1080.0" y="88.0" font-size="16" font-weight="400" fill="#A3AFBE" text-anchor="start">at 2-back</text>
+<text x="720.0" y="432.0" font-size="18" font-weight="400" fill="#A3AFBE" text-anchor="start">78 connectivity features: mean change from 0-back to 2-back</text>
+</svg>
