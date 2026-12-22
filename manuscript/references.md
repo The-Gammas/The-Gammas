@@ -24,15 +24,18 @@ Running bibliography, collected by the team. Annotations note why each is releva
 
 - **Chan M.Y., Park D.C., Savalia N.K., Petersen S.E., Wig G.S., Decreased segregation of brain
   systems across the healthy adult lifespan** — *PNAS* 111(46):E4997–E5006, 2014.
-  Origin of the graph-theoretic **system segregation** metric — a within/between-network edge-fraction
-  balance, SS = (Bw − Bb)/Bw, **not** Newman modularity. Resting-state; segregation declines across the
+  Origin of the graph-theoretic **system segregation** metric — a within/between-network balance of **mean
+  correlation**, SS = (Zw − Zb)/Zw, **not** Newman modularity and **not** an edge fraction. Chan defines
+  it on Fisher z-transformed correlations; our implementation
+  (`gammas.contributed.measure_system_segregation`) uses untransformed Pearson r, so cite it as *adapted
+  from* Chan: applying a Fisher transform will not return our 0.3271 → 0.3035. Resting-state; segregation declines across the
   adult lifespan. Cite as the origin (paired with Calder 2026) for the single claim that resting system
   segregation is linked to cognition — the analogy our notebook draws for the 0-back baseline modularity,
   qualified because 0-back is task, not rest.
 - **Calder C.N., Helmick C., Hashmi J.A., High brain network system segregation is differentially
   linked with cognitive performance across the life span** — *Network Neuroscience* 10(2):352–373, 2026.
-  Life-span extension of Chan 2014: resting-state system segregation (Chan within/between edge-fraction
-  SS on a Schaefer 200-ROI / 7-network parcellation, **not** Newman modularity), n=296 across 18–89 y.
+  Life-span extension of Chan 2014: resting-state system segregation (Chan within/between SS
+  on a Schaefer 200-ROI / 7-network parcellation, **not** Newman modularity), n=296 across 18–89 y.
   Higher SS links to better cognition, but the link is **age-dependent** — semantic in both age groups,
   executive only in older adults; effects small (rs ≈ 0.2–0.3), the band our baseline-modularity result
   (r ~0.18) sits inside. *(Caveat: resting-state, **not** an HCP 0→2-back template; our 0-back Newman

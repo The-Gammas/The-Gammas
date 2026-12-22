@@ -17,9 +17,14 @@ or minutes that evidence it.
 
 ## Authors
 
-Listed in the order fixed on 20 Jul 2026 and used in the submitted abstract. That order and those
-spellings are canonical; variants in frozen dated records — earlier minutes, GitHub handles — are not
-corrected.
+Listed in the order fixed on 20 Jul 2026 ([minutes §1.3](docs/meetings/2026-07-20.md)). That order and
+those spellings are canonical here; variants in frozen dated records — earlier minutes, GitHub handles —
+are not corrected.
+
+**The abstract PDF submitted that same day uses a different order:** Arefeh Lali Dehaghi · Valeria
+Moraga · Kerem Akyurt · Goutham Arcod · Jaime Alonso Pineda Moreno. (The PDF carries personal e-mail
+addresses, so it is kept out of this repository.) No later decision reconciles the two, so any future
+submission, release or DOI needs the group to choose one explicitly.
 
 | # | Author | CRediT roles | Evidence |
 |---|---|---|---|

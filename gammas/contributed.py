@@ -17,14 +17,18 @@ import numpy as np
 
 def measure_system_segregation(fc_matrix: np.ndarray, network_names: np.ndarray,
                                societies) -> float:
-    """Chan-style system segregation, ``(W - B) / W``. **Goutham Arcod's method, verbatim.**
+    """Chan-style system segregation, ``(W - B) / W``. **Goutham Arcod's method.**
 
     Origin: ``measure_system_segregation`` in `sandbox/goutham/FCM_entropy.ipynb`
-    (commit ``f886169``). Moved here unchanged so the group-level direction this project
-    reports is his method and not a re-derivation of it. Chan et al. 2014, PNAS.
+    (commit ``f886169``). Same logic, reformatted; both versions return identical values, so
+    the group-level direction this project reports is his method and not a re-derivation of it.
+
+    Adapted from Chan et al. 2014, PNAS, who define it on Fisher z-transformed correlations. This
+    version takes the matrix as given, and the project passes untransformed Pearson r.
 
     Within-network means take the strict upper triangle, so the diagonal never inflates ``W``,
-    and a network contributes to ``W`` only when its within-network mean is positive.
+    and a network contributes to ``W`` only when its within-network mean is positive. That exclusion
+    does not apply to ``B``, which averages over every network.
 
     Args:
         fc_matrix: ``(n_roi, n_roi)`` functional-connectivity matrix for one condition.
